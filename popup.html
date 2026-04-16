@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/style.css">
+  <title>WA Extractor</title>
+</head>
+<body>
+
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-icon active" data-tab="home">🏠</div>
+      <div class="sidebar-icon" data-tab="settings">⚙️</div>
+      <div class="sidebar-icon" data-tab="help">❓</div>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-icon">💼</div>
+    </aside>
+
+    <main class="content">
+      
+      <header class="header">
+        <h2 class="brand">WA Extractor <span class="badge">PRO</span></h2>
+      </header>
+
+      <nav class="nav-tabs">
+        <button class="tab-link active" data-target="tab-contacts">Contacts</button>
+        <button class="tab-link" data-target="tab-groups">Groups</button>
+        <button class="tab-link" data-target="tab-labels">Labels</button>
+      </nav>
+
+      <section id="tab-contacts" class="tab-content active">
+        <div class="filter-box">
+          <label class="radio-container">
+            <input type="radio" name="contactFilter" checked>
+            <span class="radio-checkmark"></span>
+            All Contacts (Open List)
+          </label>
+          <label class="radio-container">
+            <input type="radio" name="contactFilter">
+            <span class="radio-checkmark"></span>
+            Saved Only
+          </label>
+        </div>
+        <div class="info-box">
+          ℹ️ Open the "New Chat" list in WhatsApp before clicking Start.
+        </div>
+      </section>
+
+      <section id="tab-groups" class="tab-content">
+        <div class="input-group">
+          <label>Group Name (For File)</label>
+          <input type="text" id="groupName" placeholder="e.g. Yabatech Class">
+        </div>
+        <div class="info-box">
+          ℹ️ Open specific "Group Info" and scroll down to members.
+        </div>
+      </section>
+
+      <section id="tab-labels" class="tab-content">
+        <div class="empty-state">
+          WA Business Only
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="format-selector">
+          <select id="exportFormat">
+            <option value="csv">CSV (Excel)</option>
+            <option value="xlsx">Excel (.xlsx)</option>
+            <option value="json">JSON</option>
+            <option value="vcf">VCard (Phone)</option>
+          </select>
+        </div>
+        <button id="startBtn" class="btn-primary">START EXPORTING</button>
+        <div id="statusMsg" class="status-text">Ready to extract</div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script type="module" src="js/popup.js"></script>
+</body>
+</html>

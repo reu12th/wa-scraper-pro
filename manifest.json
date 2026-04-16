@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "WA Contacts Extractor Ultimate",
+  "version": "3.0",
+  "description": "Pro tool to export Contacts, Chats, and Groups to Excel/VCF.",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.png"
+  },
+  "icons": {
+    "128": "icons/icon.png"
+  }
+}
